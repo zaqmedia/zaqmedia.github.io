@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://zaqmedia.film/sitemap.xml
+Sitemap: https://zaqmedia.github.io/sitemap.xml
