@@ -1,4 +1,298 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://zaqmedia.github.io/</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://zaqmedia.github.io/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image><image:loc>https://zaqmedia.github.io/assets/og-image.jpg</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://i.vimeocdn.com/video/2212214316-5678e97422fbcbc7acb28efd2a18a26ea8400acb233dc7f1d8c1350d419902c6-d_1280?region=us</video:thumbnail_loc>
+      <video:title>Wal&#x27;aansoo | Short film trailer</video:title>
+      <video:description>Wal&#x27;aansoo: short film trailer produced by ZAQ Media, a video production company in Addis Ababa, Ethiopia.</video:description>
+      <video:player_loc>https://player.vimeo.com/video/1235870785</video:player_loc>
+      <video:duration>52</video:duration>
+      <video:publication_date>2026-10-14</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.vimeocdn.com/video/2212260660-c42df487137da43cf05013da531e3d7d52d50d434e8e9e2b89e67b9c7a0a5324-d_960?region=us</video:thumbnail_loc>
+      <video:title>Short Movie | Short film · 2025</video:title>
+      <video:description>Short Movie: short film · 2025 produced by ZAQ Media, a video production company in Addis Ababa, Ethiopia.</video:description>
+      <video:player_loc>https://player.vimeo.com/video/1191829883</video:player_loc>
+      <video:duration>598</video:duration>
+      <video:publication_date>2026-05-13</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.vimeocdn.com/video/2156605234-cd80dcbb28299fc4efe74c81eff75e4d6b13445f9e8b7d961471ecfed411530d-d_1280?region=us</video:thumbnail_loc>
+      <video:title>Ken Bon Coffee | Brand commercial</video:title>
+      <video:description>Ken Bon Coffee: brand commercial produced by ZAQ Media, a video production company in Addis Ababa, Ethiopia.</video:description>
+      <video:player_loc>https://player.vimeo.com/video/1191559950</video:player_loc>
+      <video:duration>96</video:duration>
+      <video:publication_date>2026-05-12</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.vimeocdn.com/video/1810334875-fa56b4eddef6b80297ea974336032fa28d8b78624fb74da0ae174ea36765ada8-d_1280?region=us</video:thumbnail_loc>
+      <video:title>Yetem Coffee Farm | Commercial</video:title>
+      <video:description>Yetem Coffee Farm: commercial produced by ZAQ Media, a video production company in Addis Ababa, Ethiopia.</video:description>
+      <video:player_loc>https://player.vimeo.com/video/920349649</video:player_loc>
+      <video:duration>62</video:duration>
+      <video:publication_date>2024-03-07</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.vimeocdn.com/video/2156605510-4cc87b24dbf82f4816a9bcabbe3734f6d6957548c39f9b6104d6e90af4391b50-d_1280?region=us</video:thumbnail_loc>
+      <video:title>Mella | TV commercial</video:title>
+      <video:description>Mella: tV commercial produced by ZAQ Media, a video production company in Addis Ababa, Ethiopia.</video:description>
+      <video:player_loc>https://player.vimeo.com/video/1191560115</video:player_loc>
+      <video:duration>103</video:duration>
+      <video:publication_date>2026-05-12</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.vimeocdn.com/video/2156605420-c5bfe4e46054c5e4d073e6cc8797f5a2f1028e5ab359ea5cf6ec51e32974ce77-d_1280?region=us</video:thumbnail_loc>
+      <video:title>Awash Bank | Campaign teaser ad</video:title>
+      <video:description>Awash Bank: campaign teaser ad produced by ZAQ Media, a video production company in Addis Ababa, Ethiopia.</video:description>
+      <video:player_loc>https://player.vimeo.com/video/1191559787</video:player_loc>
+      <video:duration>20</video:duration>
+      <video:publication_date>2026-05-12</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.vimeocdn.com/video/1955945952-c2ce8dfb2b29ee134f80bfbabd8371afbb24ffe5727a4c0ea900b0f9aa5146fd-d_1280?region=us</video:thumbnail_loc>
+      <video:title>Chobe | Teaser ad</video:title>
+      <video:description>Chobe: teaser ad produced by ZAQ Media, a video production company in Addis Ababa, Ethiopia.</video:description>
+      <video:player_loc>https://player.vimeo.com/video/1034598634</video:player_loc>
+      <video:duration>65</video:duration>
+      <video:publication_date>2024-11-29</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.vimeocdn.com/video/1955948401-73d3cf47e07bfa767c4bbb61d5a598e3220f1c8888db50b7d2b6b4cd6b86d47b-d_1280?region=us</video:thumbnail_loc>
+      <video:title>Chobe VII | Teaser ad</video:title>
+      <video:description>Chobe VII: teaser ad produced by ZAQ Media, a video production company in Addis Ababa, Ethiopia.</video:description>
+      <video:player_loc>https://player.vimeo.com/video/1034600720</video:player_loc>
+      <video:duration>39</video:duration>
+      <video:publication_date>2024-11-29</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.vimeocdn.com/video/2212232227-fcf988468ae646201bdec7598f755a1e0463b4df69fea990133a03d4f2b00f78-d_1280?region=us</video:thumbnail_loc>
+      <video:title>YBBS 2026 | After movie</video:title>
+      <video:description>YBBS 2026: after movie produced by ZAQ Media, a video production company in Addis Ababa, Ethiopia.</video:description>
+      <video:player_loc>https://player.vimeo.com/video/1235884878</video:player_loc>
+      <video:duration>77</video:duration>
+      <video:publication_date>2026-10-14</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.vimeocdn.com/video/1987453423-8eaab49bd461d74a68b246286c31466da7e885d0ae1357cffbb59a95587b32e1-d_1280?region=us</video:thumbnail_loc>
+      <video:title>ZTE | After movie</video:title>
+      <video:description>ZTE: after movie produced by ZAQ Media, a video production company in Addis Ababa, Ethiopia.</video:description>
+      <video:player_loc>https://player.vimeo.com/video/1060834170</video:player_loc>
+      <video:duration>72</video:duration>
+      <video:publication_date>2025-02-27</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.vimeocdn.com/video/2212227925-3380b1bf21b5797bf92d9e55f692c664ee0cc6afd2556e62da45955fd035cb0b-d_1280?region=us</video:thumbnail_loc>
+      <video:title>Strictly Soul | Pre-event ad</video:title>
+      <video:description>Strictly Soul: pre-event ad produced by ZAQ Media, a video production company in Addis Ababa, Ethiopia.</video:description>
+      <video:player_loc>https://player.vimeo.com/video/1235881493</video:player_loc>
+      <video:duration>89</video:duration>
+      <video:publication_date>2026-10-14</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.vimeocdn.com/video/2156485619-c466b7e1f7ad7fe99d7118acb729b8671b5a47e3e90c4bbde47d4716fa88bb34-d_1280?region=us</video:thumbnail_loc>
+      <video:title>YBBS | Promo film · 2026</video:title>
+      <video:description>YBBS: promo film · 2026 produced by ZAQ Media, a video production company in Addis Ababa, Ethiopia.</video:description>
+      <video:player_loc>https://player.vimeo.com/video/1191470625</video:player_loc>
+      <video:duration>127</video:duration>
+      <video:publication_date>2026-05-12</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.vimeocdn.com/video/1937794602-43ae3b6ac9042ad48e151eca84092ffd65b6c45f93392129cb4ea9127a922562-d_1280?region=us</video:thumbnail_loc>
+      <video:title>Chobe VI | Festival reel</video:title>
+      <video:description>Chobe VI: festival reel produced by ZAQ Media, a video production company in Addis Ababa, Ethiopia.</video:description>
+      <video:player_loc>https://player.vimeo.com/video/1019421601</video:player_loc>
+      <video:duration>64</video:duration>
+      <video:publication_date>2024-10-14</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.vimeocdn.com/video/1810340353-6b85adab64a77c6765e2c92f18541fcc24b4eefa04dcd41979b2fd27ba40b898-d_1280?region=us</video:thumbnail_loc>
+      <video:title>Kuriftu Resort | New Year’s Eve production</video:title>
+      <video:description>Kuriftu Resort: new Year’s Eve production produced by ZAQ Media, a video production company in Addis Ababa, Ethiopia.</video:description>
+      <video:player_loc>https://player.vimeo.com/video/920352538</video:player_loc>
+      <video:duration>72</video:duration>
+      <video:publication_date>2024-03-07</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.vimeocdn.com/video/1955947644-ad158a8cf6cc058aadfafb299930206bfbb2200520584e78529060b28b2330b4-d_1280?region=us</video:thumbnail_loc>
+      <video:title>Benji Gaga | Short film</video:title>
+      <video:description>Benji Gaga: short film produced by ZAQ Media, a video production company in Addis Ababa, Ethiopia.</video:description>
+      <video:player_loc>https://player.vimeo.com/video/1034600150</video:player_loc>
+      <video:duration>73</video:duration>
+      <video:publication_date>2024-11-29</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://zaqmedia.github.io/assets/thumbs/nabtop-fit.jpg</video:thumbnail_loc>
+      <video:title>NabTop Fashion | Social content</video:title>
+      <video:description>NabTop Fashion: social content produced by ZAQ Media, a video production company in Addis Ababa, Ethiopia.</video:description>
+      <video:player_loc>https://player.vimeo.com/video/1253277246</video:player_loc>
+      <video:duration>34</video:duration>
+      <video:publication_date>2026-12-07</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://zaqmedia.github.io/assets/thumbs/nabtop-vest.jpg</video:thumbnail_loc>
+      <video:title>NabTop Fashion | Social content</video:title>
+      <video:description>NabTop Fashion: social content produced by ZAQ Media, a video production company in Addis Ababa, Ethiopia.</video:description>
+      <video:player_loc>https://player.vimeo.com/video/1253276616</video:player_loc>
+      <video:duration>17</video:duration>
+      <video:publication_date>2026-12-07</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.vimeocdn.com/video/2212223588-ef87fa7ae732fc23b13a6d617d85f120db1d9d004d4c5a4410ebd6914d49f143-d_1280?region=us</video:thumbnail_loc>
+      <video:title>BOA Marketing | Social media ad</video:title>
+      <video:description>BOA Marketing: social media ad produced by ZAQ Media, a video production company in Addis Ababa, Ethiopia.</video:description>
+      <video:player_loc>https://player.vimeo.com/video/1235876124</video:player_loc>
+      <video:duration>72</video:duration>
+      <video:publication_date>2026-10-14</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.vimeocdn.com/video/2093568720-a30dd8d22b563925af4eb0d6276bc934e6d0596ace8667aa510a0251f4e29f23-d_1280?region=us</video:thumbnail_loc>
+      <video:title>Kaba Communication | Social media ad</video:title>
+      <video:description>Kaba Communication: social media ad produced by ZAQ Media, a video production company in Addis Ababa, Ethiopia.</video:description>
+      <video:player_loc>https://player.vimeo.com/video/1144837463</video:player_loc>
+      <video:duration>40</video:duration>
+      <video:publication_date>2025-12-09</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.vimeocdn.com/video/2212234334-473ca1193379092380881ccc9e6c8502f264092f5078187d6ccdf21b23d845b2-d_960?region=us</video:thumbnail_loc>
+      <video:title>SAF Home Decor | Social media ad</video:title>
+      <video:description>SAF Home Decor: social media ad produced by ZAQ Media, a video production company in Addis Ababa, Ethiopia.</video:description>
+      <video:player_loc>https://player.vimeo.com/video/1235887708</video:player_loc>
+      <video:duration>41</video:duration>
+      <video:publication_date>2026-10-14</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.vimeocdn.com/video/2019008509-18f1397fe12173ff483e49da5d4cc804fbad6eb07668305dab6cd71ec55921a4-d_1280?region=us</video:thumbnail_loc>
+      <video:title>Kaba Communication | Social media ad</video:title>
+      <video:description>Kaba Communication: social media ad produced by ZAQ Media, a video production company in Addis Ababa, Ethiopia.</video:description>
+      <video:player_loc>https://player.vimeo.com/video/1087089847</video:player_loc>
+      <video:duration>34</video:duration>
+      <video:publication_date>2025-05-23</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.vimeocdn.com/video/1938870445-4edd60bf6e653e2b288f22c99b8407d838192a59811419d002e17820cd526be7-d_960?region=us</video:thumbnail_loc>
+      <video:title>Tona Coffee | Social media ad</video:title>
+      <video:description>Tona Coffee: social media ad produced by ZAQ Media, a video production company in Addis Ababa, Ethiopia.</video:description>
+      <video:player_loc>https://player.vimeo.com/video/1020323927</video:player_loc>
+      <video:duration>24</video:duration>
+      <video:publication_date>2024-10-16</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.vimeocdn.com/video/1987448069-337c6557f015b4bb60ea2cbe66215c9b2c53d8fe4a9b474e5db087087aab44d1-d_1280?region=us</video:thumbnail_loc>
+      <video:title>Sotta Pizza | Social media ad</video:title>
+      <video:description>Sotta Pizza: social media ad produced by ZAQ Media, a video production company in Addis Ababa, Ethiopia.</video:description>
+      <video:player_loc>https://player.vimeo.com/video/1060829979</video:player_loc>
+      <video:duration>34</video:duration>
+      <video:publication_date>2025-02-27</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.vimeocdn.com/video/2156605771-23fc45e47ce0d687e74335733a66d9c4eef09f9a7173bab5da11b386c6335945-d_1280?region=us</video:thumbnail_loc>
+      <video:title>Alpha Zone | Social content</video:title>
+      <video:description>Alpha Zone: social content produced by ZAQ Media, a video production company in Addis Ababa, Ethiopia.</video:description>
+      <video:player_loc>https://player.vimeo.com/video/1191560294</video:player_loc>
+      <video:duration>20</video:duration>
+      <video:publication_date>2026-05-12</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.vimeocdn.com/video/2156605822-7c0b194a51d2cb9b3146a67259d143c86bc3060304b977c56e8e116825ee75a1-d_1280?region=us</video:thumbnail_loc>
+      <video:title>Baki | Social media ad</video:title>
+      <video:description>Baki: social media ad produced by ZAQ Media, a video production company in Addis Ababa, Ethiopia.</video:description>
+      <video:player_loc>https://player.vimeo.com/video/1191561053</video:player_loc>
+      <video:duration>91</video:duration>
+      <video:publication_date>2026-05-12</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.vimeocdn.com/video/2087927118-caf324b0766a5d8aa3c4833e6a3414c5b808483d27b10f84d430263e2100bca1-d_1280?region=us</video:thumbnail_loc>
+      <video:title>Go Lime | Social content</video:title>
+      <video:description>Go Lime: social content produced by ZAQ Media, a video production company in Addis Ababa, Ethiopia.</video:description>
+      <video:player_loc>https://player.vimeo.com/video/1140786933</video:player_loc>
+      <video:duration>15</video:duration>
+      <video:publication_date>2025-11-26</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.vimeocdn.com/video/1955918571-746def0472b06552f836c5cbfb1b2ab7ab6f23a1e19a19f3af9fd08507928bc0-d_1280?region=us</video:thumbnail_loc>
+      <video:title>Chuye&#x27;s Bridal | Bridal reel</video:title>
+      <video:description>Chuye&#x27;s Bridal: bridal reel produced by ZAQ Media, a video production company in Addis Ababa, Ethiopia.</video:description>
+      <video:player_loc>https://player.vimeo.com/video/1034575475</video:player_loc>
+      <video:duration>18</video:duration>
+      <video:publication_date>2024-11-29</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://zaqmedia.github.io/assets/thumbs/noah-wegesha.jpg</video:thumbnail_loc>
+      <video:title>Noah Real Estate | Campaign ad</video:title>
+      <video:description>Noah Real Estate: campaign ad produced by ZAQ Media, a video production company in Addis Ababa, Ethiopia.</video:description>
+      <video:player_loc>https://player.vimeo.com/video/1253563353</video:player_loc>
+      <video:duration>40</video:duration>
+      <video:publication_date>2026-12-08</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://zaqmedia.github.io/assets/thumbs/noah-jebena.jpg</video:thumbnail_loc>
+      <video:title>Noah Real Estate | Campaign ad</video:title>
+      <video:description>Noah Real Estate: campaign ad produced by ZAQ Media, a video production company in Addis Ababa, Ethiopia.</video:description>
+      <video:player_loc>https://player.vimeo.com/video/1253563280</video:player_loc>
+      <video:duration>31</video:duration>
+      <video:publication_date>2026-12-08</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.vimeocdn.com/video/2201609559-f9a9487137bf15f33afdf031b84629ae426db2e51d3e34add0f457c982813c79-d_1280?region=us</video:thumbnail_loc>
+      <video:title>Bet Afalagi | Real estate ad</video:title>
+      <video:description>Bet Afalagi: real estate ad produced by ZAQ Media, a video production company in Addis Ababa, Ethiopia.</video:description>
+      <video:player_loc>https://player.vimeo.com/video/1227401155</video:player_loc>
+      <video:duration>61</video:duration>
+      <video:publication_date>2026-09-16</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.vimeocdn.com/video/2193262492-d6e01f2494433f79ba0b6317217c2d92c50d4286f8fb0c150e46e8d84809bfb6-d_1280?region=us</video:thumbnail_loc>
+      <video:title>Bet Afalagi | Real estate ad</video:title>
+      <video:description>Bet Afalagi: real estate ad produced by ZAQ Media, a video production company in Addis Ababa, Ethiopia.</video:description>
+      <video:player_loc>https://player.vimeo.com/video/1220735970</video:player_loc>
+      <video:duration>71</video:duration>
+      <video:publication_date>2026-08-24</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.vimeocdn.com/video/2188100310-44c172cbfa71c7e55a9df954a2f758c4f2651afa79d6e782055c15edc14c3356-d_1280?region=us</video:thumbnail_loc>
+      <video:title>Hospitality | Hospitality ad</video:title>
+      <video:description>Hospitality: hospitality ad produced by ZAQ Media, a video production company in Addis Ababa, Ethiopia.</video:description>
+      <video:player_loc>https://player.vimeo.com/video/1216619116</video:player_loc>
+      <video:duration>46</video:duration>
+      <video:publication_date>2026-08-08</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
 </urlset>
